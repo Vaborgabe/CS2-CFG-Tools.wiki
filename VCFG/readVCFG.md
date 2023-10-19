@@ -13,7 +13,7 @@ readVCFG(path, callback)
 ## Examples
 ### Using arrow functions
 ```js
-const cs2 = require('./test-pack.js');
+const cs2 = require('cs2-cfg-tools');
 
 //path to local cs2 user keybind VCFG file
 const vcfgPath = `C:\\Program Files (x86)\\Steam\\userdata\\${STEAMUSERID}\\730\\remote\\cs2_user_keys.vcfg`;
@@ -24,7 +24,7 @@ cs2.readVCFG(vcfgPath, (data) => {;
 ```
 ### Using callback function
 ```js
-const cs2 = require('./test-pack.js');
+const cs2 = require('cs2-cfg-tools');
 
 //path to local cs2 user keybind VCFG file
 const vcfgPath = `C:\\Program Files (x86)\\Steam\\userdata\\${STEAMUSERID}\\730\\remote\\cs2_user_keys.vcfg`;
