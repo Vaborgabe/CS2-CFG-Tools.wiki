@@ -6,9 +6,10 @@ readVCFG(path, callback)
 ```
 ### Parameters
 `path`:
-	The path to the VCFG file to read
+> The path to the VCFG file to read
+
 `callback`:
-	A callback function or arrow function that's called upon completion, the parsed object will be sent to the callback
+> A callback function or arrow function that's called upon completion, the parsed object will be sent to the callback
 ## Examples
 ### Using arrow functions
 ```js
@@ -34,3 +35,4 @@ function callback(data) {
 
 cs2.readVCFG(vcfgPath, callback);
 ```
+## See Also
