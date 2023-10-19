@@ -59,3 +59,4 @@ console.log(vcfgData);
 ```
 # See Also
 * [writeVCFG](https://github.com/Vaborgabe/CS2-CFG-Tools/wiki/writeVCFG)
+* [vcfgWriteString](https://github.com/Vaborgabe/CS2-CFG-Tools/wiki/vcfgWriteString)

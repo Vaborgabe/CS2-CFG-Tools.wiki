@@ -77,3 +77,4 @@ out/cs2_user_keys.vcfg expected contents
 ```
 # See Also
 * [readVCFG](https://github.com/Vaborgabe/CS2-CFG-Tools/wiki/readVCFG)
+* [vcfgWriteString](https://github.com/Vaborgabe/CS2-CFG-Tools/wiki/vcfgWriteString)
