@@ -1,5 +1,5 @@
-- [Home](Home.md)
+- [Home](Home)
 - VCFG
-	- [readVCFG](readVCFG.md)
-	- [writeVCFG](writeVCFG.md)
-	- [vcfgWriteString](vcfgWriteString.md)
+	- [readVCFG](readVCFG)
+	- [writeVCFG](writeVCFG)
+	- [vcfgWriteString](vcfgWriteString)
