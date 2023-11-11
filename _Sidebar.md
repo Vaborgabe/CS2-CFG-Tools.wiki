@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Gamestate Integration](GSI)
 - VCFG
 	- [readVCFG](readVCFG)
 	- [writeVCFG](writeVCFG)
