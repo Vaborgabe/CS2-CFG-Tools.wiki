@@ -3,3 +3,5 @@
 	- [readVCFG](readVCFG)
 	- [writeVCFG](writeVCFG)
 	- [vcfgWriteString](vcfgWriteString)
+- Advanced Uses
+	- [find CSGO Dir](findCsgoDir)
